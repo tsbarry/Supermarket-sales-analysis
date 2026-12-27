@@ -39,6 +39,9 @@ The goal is to use data analytics to understand business performance, identify o
 | Python | Database creation and CSV data loading |
 | Psycopg2 | Connecting Python to PostgreSQL |
 | Visual Studio Code | SQL and Python development environment |
+| Git & GitHub | Version control and project documentation|
+| Tableau/Power BI | Visual analytical platform|
+
 
 ## Dataset Description
 
