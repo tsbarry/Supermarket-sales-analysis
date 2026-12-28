@@ -3,13 +3,14 @@
 ## Table of Contents
 
 1. [Project Overview](#project-overview)
-2. [Project Objectives](#project-objectives)
-3. [Tools & Technologies](#tools--technologies)
-4. [Dataset Description](#dataset-description)
-5. [Database Setup & Preparation](#database-setup--preparation)
-6. [Exploratory Data Analysis](#exploratory-data-analysis-eda)
-7. [Key Business Findings](#key-business-findings)
-8. [Recommendations](#recommendations)
+2. [Tableau Dashboard](#Tableau-Dashboard)
+3. [Project Objectives](#project-objectives)
+4. [Tools & Technologies](#tools--technologies)
+5. [Dataset Description](#dataset-description)
+6. [Database Setup & Preparation](#database-setup--preparation)
+7. [Exploratory Data Analysis](#exploratory-data-analysis-eda)
+8. [Key Business Findings](#key-business-findings)
+9. [Recommendations](#recommendations)
 
 ## Project Overview
 
