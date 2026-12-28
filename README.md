@@ -215,7 +215,7 @@ Members generated more revenue and had higher average transaction values than No
 - Monitor repeat purchases and average transaction value.
 - Test strategies to convert occasional customers into members.
 
-### 3. Optimize Branch-Level Strategies
+### 3. Optimize Branch Level Strategies
 Giza generated the highest overall revenue, while Alex recorded the most transactions.
 
 **Recommendation:**
