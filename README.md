@@ -19,6 +19,12 @@ The analysis focuses on three supermarket branches and examines sales performanc
 
 The goal is to use data analytics to understand business performance, identify opportunities for improvement, and support data-driven decision-making.
 
+## Tableau Dashboard
+
+Explore the interactive Supermarket Sales Performance Dashboard:
+
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/thierno.barry8424/viz/SupermarketSalesPerformanceDashboard_17984808297830/SUPERMARKETSALESPERFORMANCEDASHBOARD)
+
 ## Project Objectives
 
 - Evaluate overall supermarket sales performance.
